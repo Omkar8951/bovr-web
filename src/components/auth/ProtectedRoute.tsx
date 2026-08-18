@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+/* import type { ReactNode } from "react";
 
 import { Navigate } from "react-router-dom";
 
@@ -17,6 +17,7 @@ function ProtectedRoute({
 }: ProtectedRouteProps) {
 
     const { isAuthenticated } = useAuth();
+    //console.log("ProtectedRoute:", isAuthenticated);
 
     if (!isAuthenticated) {
 
@@ -26,6 +27,23 @@ function ProtectedRoute({
 
     return children;
 
+}
+
+export default ProtectedRoute; */
+
+
+import { Navigate, Outlet } from "react-router-dom";
+import { useAuth } from "../../context/useAuth";
+
+function ProtectedRoute() {
+
+    const { isAuthenticated } = useAuth();
+
+    if (!isAuthenticated) {
+        return <Navigate to="/" replace />;
+    }
+
+    return <Outlet />;
 }
 
 export default ProtectedRoute;

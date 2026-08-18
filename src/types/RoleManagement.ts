@@ -1,3 +1,4 @@
+import type {RolePositionVerticalMapper} from "../types/RolePositionVerticalMapper";
 export interface RoleManagement{
     recordId?: string;
     roleName?: string;
@@ -6,4 +7,8 @@ export interface RoleManagement{
     remarks?: string;
     positionName?: string;
     vertical?: string;
+    makerId?: string;
+    selectedVertical?: string[];
+    roleList?: RolePositionVerticalMapper[];
+
 }

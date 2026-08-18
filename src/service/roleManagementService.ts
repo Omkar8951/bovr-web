@@ -18,3 +18,9 @@ export const createRole = async (
 
     return response.data;
 };
+
+export const fetchRoleSummary = async (): Promise<RoleManagement> => {
+    const response = await api.get("/fetchRoleManagementSummary");
+
+    return response.data;
+};

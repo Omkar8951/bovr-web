@@ -13,6 +13,7 @@ export const login = async (
 };
 
 export const getCurrentUser = async () => {
+    console.log("calling auth me");
     const response = await api.get("/auth/me", {
         skipAuthErrorHandling: true,
     });

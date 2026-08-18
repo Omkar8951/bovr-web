@@ -21,6 +21,11 @@ function DashboardPage() {
                                 Role Management
                             </Link>
                         </li>
+                        <li className="breadcrumb-item">
+                            <Link to="/roleManagementSummaryPage">
+                                Role Management Summary
+                            </Link>
+                        </li>
                     </ol>
                 </nav>
             </div>

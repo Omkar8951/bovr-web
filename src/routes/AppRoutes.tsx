@@ -4,39 +4,47 @@ import LoginPage from "../pages/LoginPage";
 import DashboardPage from "../pages/DashboardPage";
 import VisitDetailsPage from "../pages/VisitDetailsPage";
 import CreateRolePage from "../pages/RoleManagement/CreateRolePage";
+import RoleSummaryPage from "../pages/RoleManagement/RoleSummaryPage";
 
 function AppRoutes() {
     return (
         <BrowserRouter basename="/bovr-web">
             <Routes>
+
+                {/* Public route */}
                 <Route
                     path="/"
-                    element={<LoginPage />} />
-                <Route
-                    path="/dashboard"
-                    element={
-                        <ProtectedRoute>
+                    element={<LoginPage />}
+                />
 
-                            <DashboardPage />
+                {/* All routes below this are protected */}
+                <Route element={<ProtectedRoute />}>
 
-                        </ProtectedRoute>
-                    } />
-                <Route
-                    path="/visit-details"
-                    element={
-                        <ProtectedRoute>
-                            <VisitDetailsPage />
-                        </ProtectedRoute>
-                    } />
-                <Route
-                    path="/createRole"
-                    element={
-                        <ProtectedRoute>
-                            <CreateRolePage />
-                        </ProtectedRoute>
-                    } />
+                    <Route
+                        path="/dashboard"
+                        element={<DashboardPage />}
+                    />
+
+                    <Route
+                        path="/visit-details"
+                        element={<VisitDetailsPage />}
+                    />
+
+                    <Route
+                        path="/createRole"
+                        element={<CreateRolePage />}
+                    />
+
+                    <Route
+                        path="/roleManagementSummaryPage"
+                        element={<RoleSummaryPage />}
+                    />
+
+                </Route>
+
             </Routes>
         </BrowserRouter>
-    )
+    );
 }
+
 export default AppRoutes;
