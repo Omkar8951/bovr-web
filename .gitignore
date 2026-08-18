@@ -12,14 +12,10 @@ dist
 dist-ssr
 *.local
 
-<<<<<<< HEAD
 # Environment variables
 .env
 .env.*
 !.env.example
-
-=======
->>>>>>> 420038e8131e6f488d58e25c60fc92b6adeaa116
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
